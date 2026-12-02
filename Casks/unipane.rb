@@ -1,6 +1,6 @@
 cask "unipane" do
-  version "0.1.1"
-  sha256 "dc966731daf6db91aadbc966d4971876a14739cee0d5db980aadf191b4ca2848"
+  version "0.1.2"
+  sha256 "53664a8c495dcba6559314676e8d016adc8b90e2b7da50b4dae91df491732ff4"
 
   url "https://github.com/busune-studio/unipane/releases/download/v#{version}/Unipane-#{version}.zip"
   name "Unipane"
